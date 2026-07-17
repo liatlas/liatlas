@@ -53,6 +53,25 @@ I'm passionate about building machine learning models, analyzing data, and creat
 
 ## Featured Projects
 
+### Tech Industry Layoff Analysis
+
+EDA on current trends in the tech industry. Evaluating the effects of the general market, AI, and subindustries on layoffs
+
+**Tech**: Python • Seaborn • Matplotlib
+
+### Customer Churn Prediction
+
+Machine Learning pipeline for predicting customer churn
+
+**Tech**: Python • Scikit-Learn • Matplotlib
+
+
+### Auto Vehicle Insurance Fraud Detection
+
+Machine Learning pipeline for detecting insurance fraud on auto claims
+
+**Tech**: Python •  Scikit-Learn • Seaborn
+
 ---
 
 ## Currently Learning
@@ -61,7 +80,6 @@ I'm passionate about building machine learning models, analyzing data, and creat
 - Deep Learning
 - Data Engineering
 - MLOps
-- Cloud Computing
 
 ---
 

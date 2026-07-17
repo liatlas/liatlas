@@ -1,16 +1,73 @@
-## Hi there 👋
+# Hi, I'm Atlas
 
-<!--
-**liatlas/liatlas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science student at the University of Georgia
 
-Here are some ideas to get you started:
+I'm passionate about building machine learning models, analyzing data, and creating projects that solve real-world problems. I'm currently looking for Data Science and Machine Learning internship opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- Data Science @ University of Georgia
+- Interested in Machine Learning, Data Analytics, and AI
+- Python | SQL | R | Git
+- Currently improving my skills in statistics, predictive modeling, and data visualization
+- Learning cloud tools and MLOps
+- Goal: Become a Machine Learning Engineer or Data Scientist
+
+---
+
+## Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Data Science
+
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- XGBoost
+
+### Visualization
+
+- Matplotlib
+- Seaborn
+- Plotly
+
+### Tools
+
+- Git
+- GitHub
+- Jupyter Notebook
+- VS Code
+- Docker
+- Linux
+
+---
+
+## Featured Projects
+
+---
+
+## Currently Learning
+
+- Machine Learning
+- Deep Learning
+- Data Engineering
+- MLOps
+- Cloud Computing
+
+---
+
+## Connect With Me
+
+- LinkedIn: https://linkedin.com/in/li-atlas
+- Email: atlasli2016@gmail.com
+
+---
